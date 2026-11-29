@@ -4,14 +4,14 @@
 
 ## About
 
-WinTube is a sleek, high-performance YouTube downloader built with C#. Designed for speed and simplicity, it delivers fast downloads of any video in the resolution you need. WinTube combines modern WinUI3 design with uncompromising performance.
+WinTube is a sleek, high-performance video downloader built with C#. Designed for speed and simplicity, it delivers fast downloads of any video in the resolution you need. WinTube combines modern WinUI3 design with uncompromising performance.
 
 
 ## How to install WinTube
 
-- Install [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and [FFmpeg](https://ffmpeg.org/)
+- Install [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 - Download the latest WinTube release
-- Install WinTube using .msix installer
+- Install WinTube using the installer
 > After installing just start WinTube and have fun :)
 
 
